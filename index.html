@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gujju Seva Kendra</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f1f3f6;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(45deg, #ff5722, #4CAF50);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.header img {
+    width: 80px;
+    border-radius: 50%;
+}
+
+.header h1 {
+    margin: 5px 0 0;
+    font-size: 22px;
+}
+
+/* Container */
+.container {
+    padding: 15px;
+}
+
+/* Card */
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+/* Buttons */
+.btn {
+    padding: 15px;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: none;
+    display: block;
+}
+
+/* Colors */
+.pan { background: #2196F3; }
+.status { background: #4CAF50; }
+.aadhaar { background: #9C27B0; }
+.download { background: #FF9800; }
+.epfo { background: #3F51B5; }
+.esic { background: #009688; }
+.khedut { background: #8BC34A; color:black; }
+.land { background: #795548; }
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 10px;
+    background: #333;
+    color: white;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <img src="logo.jpg" alt="Logo">
+    <h1>Gujju Seva Kendra</h1>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h3>📄 Online Services</h3>
+
+        <div class="grid">
+
+            <a class="btn pan" href="https://eportal.incometax.gov.in/iec/foservices/#/pre-login/instant-e-pan/getNewEpan" target="_blank">
+                🆕 e-PAN
+            </a>
+
+            <a class="btn status" href="https://www.incometax.gov.in/iec/foportal/" target="_blank">
+                📊 PAN Status
+            </a>
+
+            <a class="btn aadhaar" href="https://uidai.gov.in/" target="_blank">
+                🪪 Aadhaar
+            </a>
+
+            <a class="btn download" href="https://www.onlineservices.nsdl.com/paam/ReprintEPan.html" target="_blank">
+                ⬇️ PAN Download
+            </a>
+
+            <a class="btn epfo" href="https://www.epfindia.gov.in/" target="_blank">
+                🏦 EPFO
+            </a>
+
+            <a class="btn esic" href="https://www.esic.gov.in/" target="_blank">
+                🏥 ESIC
+            </a>
+
+            <a class="btn khedut" href="https://ikhedut.gujarat.gov.in/" target="_blank">
+                🌾 iKhedut
+            </a>
+
+            <a class="btn land" href="https://anyror.gujarat.gov.in/" target="_blank">
+                📜 7/12
+            </a>
+
+        </div>
+    </div>
+
+</div>
+
+<div class="footer">
+    Created with ❤️ Gajendra Ataliya
+</div>
+
+</body>
+</html>
